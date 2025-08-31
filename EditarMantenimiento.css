@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackEditarRuta.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+}
+
+.editar-mantenimiento-container {
+    background: rgba(40, 57, 101, .9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+    width: auto;
+    max-width: 360px; /* Ajusta este valor según necesites */
+    margin: auto; /* Asegura que el contenedor tenga margen automático en todas las direcciones */
+}
+
+h2, label, select, input[type="submit"], input[type="text"], input[type="datetime-local"], input[type="date"] {
+    color: #fff;
+    margin: 10px 0;
+    font-size: 14px;
+    display: block; /* Asegura que cada elemento se muestre en su propia línea */
+}
+
+select, input[type="submit"], input[type="text"], input[type="datetime-local"], input[type="date"] {
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255,.1);
+    color: #fff;
+    width: 100%; /* Asegura que los elementos de entrada ocupen todo el ancho del contenedor */
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho final de los elementos */
+    margin-bottom: 10px;
+}
+
+input[type="submit"] {
+    background: #28a745;
+    cursor: pointer;
+    padding: 10px 20px;
+    display: block;
+    margin: 20px auto; /* Centra el botón de envío en el contenedor */
+}

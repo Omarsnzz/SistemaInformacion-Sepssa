@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepssa</title>
+    <link rel="stylesheet" href="iniciosistema.css">
+    <style>
+html, body {
+    height: 100%; /* Esto asegura que tengan la altura mínima de la ventana del navegador */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('/Menu/Imagenes/FondoInicio.png'); /* Ajusta la ruta según sea necesario */
+    background-size: cover; /* Asegura que la imagen de fondo cubra el área disponible */
+    background-position: center; /* Centra la imagen de fondo */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    position: relative; /* Importante para el posicionamiento del pseudo-elemento */
+    min-height: 100vh; /* Cubre al menos el alto completo de la pantalla */
+}
+
+body::before {
+    content: ''; /* Necesario para mostrar el pseudo-elemento */
+    position: absolute; /* Cubre el `body` */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(27, 27, 101, 0.5); /* Color azul con opacidad */
+    z-index: 0; /* Asegura que la capa de opacidad se muestre detrás del contenido */
+}
+
+/* Estilos para asegurar que el contenido se muestre por encima de la capa de opacidad */
+.navbar, h1, .imagenes-animadas, .mapa-animado, .navbar img, .imagenes-animadas img, .mapa-animado iframe {
+    position: relative;
+    z-index: 1;
+}
+
+/* Centrado del mapa */
+.mapa-animado {
+    display: flex;
+    justify-content: center; /* Centra el contenido horizontalmente */
+}
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <img src="Imagenes/LOGO.png" alt="Sepssa Logo" class="logo">
+        <a href="MenuRutas.html">Rutas</a>
+        <a href="MenuClientes.html">Clientes</a>
+        <a href="MenuMantenimiento.html">Mantenimiento</a>
+        <a href="MenuServicio.html">Servicios</a>
+        <a href="MenuUnidades.html">Unidades</a>
+        <a href="login.php">Iniciar Sesión en Sepssa</a>
+    </div>
+
+    <div class="titulo-contenedor">
+        <h1 style="color: white;">Super Express del Pacifico Sur</h1>
+    </div>
+    
+    <div class="imagenes-animadas">
+        <img src="Imagenes/F1.JPG" alt="Imagen F1">
+        <img src="Imagenes/F2.JPG" alt="Imagen F2">
+        <img src="Imagenes/F3.JPG" alt="Imagen F3">
+        <img src="Imagenes/F4.JPG" alt="Imagen F4">
+    </div>
+    
+    <!-- Contenedor del mapa con animación -->
+    <div class="mapa-animado">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.506115012424!2d-99.55764378563402!3d18.347807287470148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cc478dfca88799%3A0xa6800482164d4c70!2sSepssa!5e0!3m2!1sen!2s!4v1646430384549!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</body>
+</html>

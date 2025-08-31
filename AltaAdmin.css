@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackRutas.png') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.altas-admin-container {
+    background: rgba(40, 57, 101, .9); /* Un fondo semi-transparente oscuro */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2); /* Una sombra suave para dar profundidad */
+    width: auto;
+    max-width: 600px; /* Un ancho máximo para mantener el formulario manejable */
+    margin: auto; /* Centrar el contenedor en la página */
+    color: #fff; /* Texto blanco para contraste */
+    text-align: center; /* Alineación central del texto */
+}
+
+h2, label, input[type="submit"], input[type="text"], input[type="password"], input[type="email"] {
+    margin: 10px 0; /* Espaciado uniforme para todos los elementos */
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="submit"] {
+    width: calc(100% - 20px); /* Ajuste de ancho para el padding */
+    padding: 10px; /* Padding para hacer los campos más accesibles */
+    border-radius: 5px; /* Bordes redondeados suaves */
+    border: none; /* Eliminar el borde por defecto */
+    background: rgba(255, 255, 255, .8); /* Fondo ligeramente transparente */
+}
+
+input[type="submit"] {
+    background-color: #1161ee; /* Un color distintivo para el botón de enviar */
+    color: #fff; /* Texto del botón en blanco */
+    cursor: pointer; /* Cambiar el cursor para indicar clic */
+}

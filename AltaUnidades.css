@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackRutas.png') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.altas-unidades-container {
+    background: rgba(40, 57, 101, .9);
+    padding: 15px; /* Más compacto */
+    border-radius: 10px; /* Bordes redondeados para un look suave */
+    width: 300px; /* Ancho del contenedor más estrecho para un aspecto cuadrado */
+    max-width: 90%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h2, p {
+    color: #fff;
+    text-align: center;
+    width: 100%;
+    margin: 10px 0; /* Menos espacio alrededor del título y mensajes para un look más apretado */
+}
+
+label, input[type="submit"], input[type="number"], input[type="text"], input[type="email"], select {
+    color: #fff;
+    margin: 6px 0; /* Reducción del margen entre elementos */
+    font-size: 14px; /* Tamaño de fuente más pequeño para acompañar el diseño más compacto */
+    display: block;
+    width: 100%; /* Los elementos se extienden para llenar el ancho del contenedor */
+}
+
+input[type="number"], input[type="text"], input[type="email"], select {
+    padding: 8px; /* Ajuste para hacer que los campos de entrada sean un poco más estrechos */
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, .1);
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background: #1161ee;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    display: block;
+    margin: 15px auto; /* Ajuste del margen para centrar el botón de manera más apretada */
+    width: auto; /* El botón se ajusta al contenido */
+}

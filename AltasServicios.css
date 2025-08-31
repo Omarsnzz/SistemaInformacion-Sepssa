@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackDetalleRuta.png') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    height: 100vh;
+}
+
+.alta-servicios-container {
+    background: rgba(40, 57, 101, .9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+    max-width: 600px;
+    width: 80%;
+    color: #fff;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: center; /* Centra el contenido de .form-group */
+    margin-bottom: 20px; /* Espaciado entre cada grupo de formulario */
+}
+
+label {
+    display: block; /* Hace que la etiqueta ocupe su propia línea */
+    color: #fff; /* Ajusta el color según necesites */
+    margin-bottom: 5px; /* Espaciado entre la etiqueta y el input */
+}
+
+input[type="number"], input[type="text"], input[type="date"], select {
+    display: block; /* Asegura que el input ocupe su propia línea */
+    margin: 0 auto; /* Centra el input horizontalmente */
+    background: #fff; /* Fondo blanco para los inputs */
+    border: 1px solid #ccc; /* Borde sutil para los inputs */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 10px; /* Espaciado interno */
+    width: calc(100% - 22px); /* Ajuste de ancho debido al padding y border */
+}
+
+input[type="submit"] {
+    background-color: #1161ee;
+    cursor: pointer;
+    padding: 10px 20px;
+    display: block;
+    margin: 20px auto; /* Centra el botón de envío en el contenedor */
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+}

@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackEditarRuta.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.editar-rutas-container, .seleccionar-ruta-container {
+    background: rgba(40, 57, 101, .9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    max-width: 360px;
+    margin-bottom: 20px; /* Espacio entre los formularios si es necesario */
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+label, select, input[type="submit"], input[type="text"], input[type="datetime-local"] {
+    color: #fff;
+    margin: 5px;
+    font-size: 14px;
+    display: block;
+}
+
+select, input[type="submit"], input[type="text"], input[type="datetime-local"] {
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255,.1);
+    color: #fff;
+    width: calc(100% - 16px);
+    margin-bottom: 10px;
+}
+
+input[type="submit"] {
+    background: #28a745; /* Verde para 'Guardar Cambios', rojo (#e74c3c) para 'Eliminar' si es necesario */
+    cursor: pointer;
+    padding: 10px 20px;
+    display: block;
+    margin: 20px auto;
+}
+
+div {
+    background-color: rgba(0, 123, 255, 0.3); /* Azul para mensajes generales */
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+}

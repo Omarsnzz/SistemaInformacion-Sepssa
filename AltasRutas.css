@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/BackRutas.png') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.altas-rutas-container {
+    background: rgba(40, 57, 101, .9);
+    padding: 10px; /* Reducción del padding */
+    border-radius: 10px;
+    width: auto;
+    max-width: 95%; /* Ampliación para aprovechar el ancho de la pantalla */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+    display: flex; /* Cambio a flex para intentar un layout más horizontal */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten según el ancho */
+    align-items: center; /* Centra los elementos verticalmente */
+    justify-content: center; /* Centra los elementos horizontalmente */
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    width: 100%; /* Asegura que el título ocupe toda la línea */
+    margin-bottom: 10px; /* Reduce el margen */
+}
+
+label, select, input[type="submit"], .alert, input[type="text"], input[type="number"], input[type="datetime-local"] {
+    color: #fff;
+    margin: 5px; /* Reduce márgenes */
+    font-size: 14px; /* Reduce el tamaño de fuente para ahorrar espacio */
+}
+
+input[type="text"], input[type="number"], input[type="datetime-local"], select {
+    padding: 8px; /* Reduce el padding */
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,.1);
+    display: inline-block; /* Cambio para mostrar en línea */
+    width: auto; /* Permite que el tamaño se ajuste al contenido */
+    min-width: 160px; /* Establece un ancho mínimo para legibilidad */
+}
+
+input[type="submit"] {
+    background: #1161ee;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    margin: 10px auto; /* Ajusta márgenes para centrar */
+    display: block; /* Mantiene el botón como bloque para centrarlo */
+}

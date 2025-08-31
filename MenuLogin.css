@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: url('/Menu/Imagenes/FondoADMIN.webp') no-repeat center center fixed; /* Ajuste la ruta relativa según sea necesario */
+    background-size: cover;
+    font-family: 'Open Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+h1 {
+    color: #ffffff; /* Color oscuro para el título para un contraste adecuado */
+    margin-bottom: 40px; /* Espacio después del título */
+}
+
+a {
+    display: block; /* Hace que cada enlace ocupe su propia línea */
+    margin: 10px 0; /* Espaciado vertical entre enlaces */
+    padding: 10px 20px; /* Padding para hacer cada enlace más grande y fácil de hacer clic */
+    background-color: #1161ee; /* Color de fondo para los enlaces */
+    color: white; /* Texto blanco para contraste */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    border-radius: 5px; /* Bordes redondeados para los enlaces */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Sombra sutil para los enlaces */
+    transition: background-color 0.3s; /* Transición suave para el efecto de hover */
+}
+
+a:hover {
+    background-color: #0a4ecd; /* Cambia el color de fondo cuando se pasa el mouse */
+}

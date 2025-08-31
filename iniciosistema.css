@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/Menu/Imagenes/FondoInicio.png') no-repeat center center fixed;
+    background-size: cover;
+    font: 600 16px/18px 'Open Sans', sans-serif;
+    min-height: 100vh; /* Cambiado de height a min-height */
+    display: flex;
+    flex-direction: column; /* Cambio para organizar el contenido en columna */
+    align-items: stretch; /* Alinea los items al ancho del contenedor */
+}
+
+/* Contenedor para los enlaces del menú y el logo */
+.navbar {
+    display: flex;
+    justify-content: flex-start; /* Alinear elementos al inicio */
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0; /* Eliminar padding para alinear con el logo */
+    width: 100%; /* Asegura que la navbar ocupe el ancho completo */
+}
+
+.logo {
+    height: 50px; /* Altura del logo */
+    padding: 10px 20px; /* Padding alrededor del logo */
+    flex-shrink: 0; /* Evitar que el logo cambie de tamaño */
+}
+
+.navbar a {
+    flex-grow: 1; /* Permitir que los enlaces ocupen el espacio restante */
+    text-align: center; /* Centrar texto dentro de los enlaces */
+    display: block;
+    text-decoration: none;
+    color: #333;
+    background-color: #fff;
+    padding: 10px 0; /* Ajustar padding verticalmente */
+    margin: 0 10px; /* Espacio entre enlaces */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+
+
+/* Logo al inicio del menú */
+.logo {
+    height: 50px; /* Ajusta este valor según sea necesario */
+    margin-right: 20px; /* Espacio entre el logo y el primer enlace */
+}
+
+
+/* Estilo para el contenedor de imágenes */
+.imagenes-animadas {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Espacio entre imágenes */
+    padding: 20px 0;
+}
+
+/* Estilo base para las imágenes */
+.imagenes-animadas img {
+    width: 280px; /* Ajusta el tamaño como prefieras */
+    opacity: 0; /* Iniciar invisible para la animación */
+    animation: slideUpFadeIn 1.5s forwards; /* Aplica la animación */
+    animation-delay: var(--animation-delay, 0s); /* Retraso de animación personalizable */
+}
+
+/* Definición de la animación */
+@keyframes slideUpFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Establecer retrasos de animación individuales para cada imagen */
+.imagenes-animadas img:nth-child(1) { --animation-delay: 0.5s; }
+.imagenes-animadas img:nth-child(2) { --animation-delay: 1s; }
+.imagenes-animadas img:nth-child(3) { --animation-delay: 1.5s; }
+.imagenes-animadas img:nth-child(4) { --animation-delay: 2s; }
+
+
+/* Contenedor del título */
+.titulo-contenedor {
+    display: flex;
+    justify-content: center; /* Centra el contenido horizontalmente */
+    align-items: center; /* Centra el contenido verticalmente */
+    padding: 20px 0; /* Ajusta el padding según sea necesario */
+}

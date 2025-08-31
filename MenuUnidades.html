@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepssa</title>
+    <link rel="stylesheet" href="Unidades.css">
+
+    <style>
+        html, body {
+            height: 100%; /* Esto asegura que tengan la altura mínima de la ventana del navegador */
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-image: url('/Menu/Imagenes/FondoInicio.png'); /* Ajusta la ruta según sea necesario */
+            background-size: cover; /* Asegura que la imagen de fondo cubra el área disponible */
+            background-position: center; /* Centra la imagen de fondo */
+            background-repeat: no-repeat; /* Evita que la imagen se repita */
+            font-family: Arial, sans-serif; /* Define la familia de fuentes para todo el body */
+            position: relative; /* Importante para el posicionamiento del pseudo-elemento */
+            min-height: 100vh; /* Cubre al menos el alto completo de la pantalla */
+        }
+
+        body::before {
+            content: ''; /* Necesario para mostrar el pseudo-elemento */
+            position: absolute; /* Cubre el `body` */
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(27, 27, 101, 0.5); /* Color azul con opacidad */
+            z-index: 0; /* Asegura que la capa de opacidad se muestre detrás del contenido */
+        }
+
+        /* Estilos para asegurar que el contenido se muestre por encima de la capa de opacidad */
+        .navbar, h1, a {
+            position: relative;
+            z-index: 1;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 0 20px; /* Añadido para dar espacio a los lados del navbar */
+        }
+
+        .logo {
+            height: 50px; /* Ajusta este valor según sea necesario */
+        }
+
+        h1 {
+            text-align: center;
+            color: white; /* Color de texto para que sea visible sobre el fondo oscuro */
+        }
+
+        a {
+            display: block;
+            text-decoration: none;
+            color: #333;
+            background-color: #fff;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #4caf50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <img src="Imagenes/LOGO.png" alt="Sepssa Logo" class="logo"> <!-- Asegúrate de ajustar la ruta del logo según sea necesario -->
+        <a href="AltaUnidades.php">Dar de alta una nueva Unidad</a>
+        <a href="BajaUnidades.php">Eliminar Unidad</a>
+        <a href="EditarUnidad.php">Editar informacion de una Unidad</a>
+        <a href="DetalleUnidad.php">Informacion de Unidad</a>
+    </div>
+
+    <div class="titulo-contenedor">
+        <h1>Super Express del Pacifico Sur</h1>
+    </div>  
+</body>
+</html>
